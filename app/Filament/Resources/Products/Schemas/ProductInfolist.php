@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Products\Schemas;
 
+use Filament\Infolists\Components\ImageEntry;
 use Filament\Infolists\Components\TextEntry;
 use Filament\Schemas\Schema;
 
@@ -17,7 +18,7 @@ class ProductInfolist
                 TextEntry::make('description')
                     ->placeholder('-')
                     ->columnSpanFull(),
-                TextEntry::make('photo')
+                ImageEntry::make('photo')
                     ->placeholder('-'),
                 TextEntry::make('miniature')
                     ->placeholder('-'),
