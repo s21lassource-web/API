@@ -30,9 +30,12 @@ class User extends Authenticatable
         ];
     }
 
-    public function canAccessPanel(
-    \Filament\Panel $panel
-): bool {
-    return $this->is_admin === true;
-}
+    protected $cast = [
+        'is_admin' => 'boolean',
+    ] ;
+
+    public function canAccessPanel(\Filament\Panel $panel): bool {
+
+        return $this->is_admin == true;
+    }
 }
